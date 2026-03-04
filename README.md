@@ -109,8 +109,11 @@ uv run quizbench/apply_topic_mapping.py \
 
 ### Step 6 (Optional): Go back to step one to generate more questions
 
-### Step 7 (Optional): Generate leadboard site:
-```
+### Step 7 (Optional): Generate leaderboard site
+
+This writes `index.html` (and `sitemap.xml`/`robots.txt` by default) to the current directory.
+
+```bash
 uv run quizbench/generate_leaderboard_site.py --csv-by-model tmp/agg_majority_by_model_ABMS20260101.csv --validity-results-csv tmp/validity_results.csv
 ```
 

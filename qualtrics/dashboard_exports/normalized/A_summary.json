@@ -1,0 +1,14 @@
+{
+  "blocks_rows": 423,
+  "observations_rows": 772,
+  "question_answer_truth_rows": 30,
+  "review_followup_rows": 6,
+  "table_type_counts": {
+    "choice_percentages": 151,
+    "choice_counts_single_metric": 96,
+    "summary_stats": 91,
+    "choice_counts": 55,
+    "text_responses": 30
+  },
+  "description_count": 181
+}

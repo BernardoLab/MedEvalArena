@@ -476,6 +476,7 @@ def render_index_html(*, payload: dict[str, Any]) -> str:
     contact_email = str(meta.get("contact_email") or "")
     issues_url = str(meta.get("issues_url") or "")
     bibtex = str(meta.get("bibtex") or "")
+    render_publication_authors = bool(meta.get("render_publication_authors") or False)
 
     def _btn(label: str, url: str, icon_html: str) -> str:
         u = _h(url)
@@ -542,7 +543,7 @@ def render_index_html(*, payload: dict[str, Any]) -> str:
 </section>
 """.rstrip()
 
-    publication_authors_html = _render_publication_authors(meta)
+    publication_authors_html = _render_publication_authors(meta) if render_publication_authors else ""
 
     generated_at = _h(str(meta.get("generated_at") or ""))
     source_csv = _h(str(meta.get("source_csv") or ""))
@@ -2125,6 +2126,7 @@ def build_payload(
     contact_email: str,
     issues_url: str,
     bibtex: str,
+    render_publication_authors: bool = False,
 ) -> dict[str, Any]:
     generated_at = (
         dt.datetime.now(dt.timezone.utc)
@@ -2158,6 +2160,7 @@ def build_payload(
             "contact_email": contact_email,
             "issues_url": issues_url,
             "bibtex": bibtex,
+            "render_publication_authors": render_publication_authors,
             "generated_at": generated_at,
             "source_csv": str(csv_path),
         },
@@ -2293,7 +2296,7 @@ def parse_args() -> argparse.Namespace:
         "--paper-url",
         dest="paper_url",
         type=str,
-        default="",
+        default="https://www.medrxiv.org/content/10.64898/2026.01.27.26344905v1",
         help="Paper URL for the hero buttons (optional).",
     )
     parser.add_argument(
@@ -2359,6 +2362,12 @@ def parse_args() -> argparse.Namespace:
         default="quizbench/prem2026medevalarena.bib",
         help="Path to a .bib file (or any text file) to include verbatim in the BibTeX section.",
     )
+    parser.add_argument(
+        "--render-publication-authors",
+        dest="render_publication_authors",
+        action="store_true",
+        help="Render publication authors/affiliations under the hero title (default: off).",
+    )
 
     return parser.parse_args()
 
@@ -2402,6 +2411,7 @@ def main() -> int:
             contact_email=args.contact_email,
             issues_url=args.issues_url,
             bibtex=bibtex_text,
+            render_publication_authors=args.render_publication_authors,
         )
     except FileNotFoundError as exc:
         missing = Path(exc.filename) if exc.filename else csv_path

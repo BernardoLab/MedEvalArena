@@ -1,0 +1,12 @@
+[
+  {
+    "input_qsf": "qualtrics/qsf_pre/MedEvalArena_20260220A.qsf",
+    "output_qsf": "qualtrics/qsf_post/MedEvalArena_20260220A_flagged_review.qsf",
+    "rater_id": "A",
+    "resolution_mode": "logic_score",
+    "score_map": "{\"A\": 30, \"B\": 6, \"C\": 6, \"D\": 6, \"E\": 6}",
+    "logic_rows": 30,
+    "removed_review_flow_entries": 30,
+    "added_branches": 30
+  }
+]

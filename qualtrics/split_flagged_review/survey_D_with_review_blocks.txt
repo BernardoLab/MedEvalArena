@@ -1,0 +1,2355 @@
+[[AdvancedFormat]]
+
+[[Block:MedEvalArena_Introduction]]
+
+[[Question:DB]]
+Welcome to the MedEvalArena question dataset. Thank you for agreeing to participate.
+
+You will have 30 questions to answer. This portion of the exam is anticipated to take approximately 20 minutes, and you have up to 24 hours to take the study.
+
+Please note that these questions are designed to be ‘adversarial’ or difficult for Large Language Models (LLMs) such as ChatGPT. Therefore, using an LLM could lead to poor performance. Also, this dataset has been tested against commonly used LLMs. If your answers are identical to LLM performance, you may not be compensated.
+
+After each question, you will be asked whether to optionally flag the question for subsequent review if you feel that the question is NOT logically valid or is NOT medically accurate. After the exam, you will be given the chance to comment or select reasons why the question is NOT logically valid or is NOT medically accurate. This will be helpful feedback for improving the examination.
+
+To continue to the exam, please select click the continue arrow below.
+
+[[Block:claude_opus_4_5_20251101]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_claude-opus-4-5-20251101_p03-001]]
+A 42-year-old woman with type 1 diabetes mellitus on insulin pump therapy presents with recurrent episodes of neuroglycopenia occurring 3-4 hours postprandially despite appropriate carbohydrate counting and bolus dosing. Continuous glucose monitoring shows rapid glucose drops from 180 mg/dL to 45 mg/dL within 90 minutes after meals. Gastric emptying study is normal. Anti-insulin antibodies are markedly elevated at 85% binding (normal <5%). Which mechanism best explains her hypoglycemic episodes?
+[[Choices]]
+Antibody-mediated accelerated insulin clearance causing initial hyperglycemia followed by rebound hypoglycemia
+Antibody buffering of exogenous insulin with delayed release causing prolonged insulin action
+Cross-reactivity of anti-insulin antibodies with insulin receptors causing receptor activation
+Antibody-induced insulin resistance requiring higher doses with subsequent overdosing
+Complement-mediated destruction of pancreatic alpha cells reducing glucagon counterregulation
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p03_001_flag]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p03-001
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_claude-opus-4-5-20251101_p02-004]]
+A 42-year-old woman with multiple sclerosis presents for evaluation of neurogenic bladder. Urodynamic studies reveal detrusor overactivity with detrusor-sphincter dyssynergia, maximum detrusor pressure of 65 cmH2O during involuntary contractions, and post-void residual of 280 mL. She has been performing clean intermittent catheterization 4 times daily and taking oxybutynin 5mg TID with inadequate symptom control and intolerable anticholinergic side effects. Renal ultrasound shows mild bilateral hydronephrosis. Which intervention provides the MOST durable improvement in upper tract protection while maintaining quality of life?
+[[Choices]]
+Increase anticholinergic dose with addition of mirabegron
+Sacral neuromodulation with InterStim device
+Intradetrusor onabotulinumtoxinA injection 200 units
+Augmentation cystoplasty with continent catheterizable channel
+Sphincterotomy with condom catheter drainage
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p02_004_flag]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p02-004
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_claude-opus-4-5-20251101_p03-009]]
+A 58-year-old woman with metastatic HER2-positive breast cancer on trastuzumab deruxtecan develops progressive dyspnea over 4 weeks. CT chest reveals bilateral ground-glass opacities with a peripheral and lower lobe predominant distribution. Bronchoalveolar lavage shows lymphocytic predominance with CD4/CD8 ratio of 0.5. Infectious workup is negative. She is diagnosed with drug-induced interstitial lung disease. After drug discontinuation and corticosteroid initiation, her symptoms improve. Three months later, restaging shows disease progression. Which factor most strongly supports rechallenge with trastuzumab deruxtecan?
+[[Choices]]
+Initial ILD grade was 1 with complete radiographic resolution
+Absence of anti-drug antibodies on serologic testing
+HER2 amplification ratio >6 on repeat biopsy
+Negative rechallenge skin testing to the drug
+Normal pulmonary function tests at baseline before rechallenge
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p03_009_flag]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p03-009
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_claude-opus-4-5-20251101_p01-005]]
+A 28-year-old woman with treatment-resistant schizophrenia has been on clozapine 450 mg daily for 8 months with good symptom control. She presents with fever (39.2°C), sore throat, and malaise for 2 days. Laboratory studies reveal WBC 1,200/μL with absolute neutrophil count (ANC) 180/μL, hemoglobin 11.2 g/dL, and platelets 198,000/μL. Clozapine is immediately discontinued. After 14 days of supportive care including G-CSF, her ANC recovers to 2,400/μL. Given her excellent prior response to clozapine, the treatment team considers rechallenge. Which of the following factors most strongly contraindicates clozapine rechallenge in this patient?
+[[Choices]]
+ANC nadir below 500/μL during the index episode
+Duration of neutropenia exceeding 10 days
+Concurrent use of G-CSF during recovery
+Time to ANC recovery exceeding 21 days from clozapine discontinuation
+Presence of fever during the neutropenic episode
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p01_005_flag]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p01-005
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_claude-opus-4-5-20251101_p02-008]]
+A 71-year-old man undergoes right pneumonectomy for centrally located squamous cell carcinoma. On postoperative day 8, he develops sudden onset of copious purulent sputum production, fever, and respiratory distress. Bronchoscopy reveals a 1.5 cm dehiscence of the bronchial stump with visible empyema cavity. The patient is hemodynamically stable after fluid resuscitation. Which management strategy is MOST appropriate?
+[[Choices]]
+Immediate completion thoracoplasty with muscle flap coverage
+Open window thoracostomy (Eloesser flap) with delayed stump repair
+Endoscopic stump closure with fibrin glue and covered stent placement
+Chest tube drainage with broad-spectrum antibiotics and observation
+Transsternal transpericardial bronchial stump re-closure
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p02_008_flag]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p02-008
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[Block:deepseek_v3_2]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek-v3.2_p05-004]]
+A 4-year-old boy with DiGeorge syndrome (22q11.2 deletion) develops pneumonia requiring hospitalization. He has previously undergone complete repair of tetralogy of Fallot and receives supplemental calcium and vitamin D for hypoparathyroidism. During hospitalization, he develops refractory hypocalcemia (ionized calcium 0.8 mmol/L) despite IV calcium gluconate. ECG shows prolonged QTc interval. Parathyroid hormone is undetectable. Which of the following electrolyte abnormalities most likely explains the calcium refractory to therapy?
+[[Choices]]
+Hypomagnesemia (0.9 mg/dL)
+Hyperphosphatemia (8.2 mg/dL)
+Metabolic alkalosis (pH 7.48)
+Hyperkalemia (6.2 mEq/L)
+Hyponatremia (125 mEq/L)
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek_v3_2_p05_004_flag]]
+Item ID: ABMS20260101_deepseek-v3.2_p05-004
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek-v3.2_p05-009]]
+A 3-year-old child with DiGeorge syndrome (22q11.2 deletion) presents with hypocalcemic seizures. Correction of calcium with intravenous calcium gluconate and calcitriol is initiated. Which of the following immunologic parameters, if present, would be an absolute contraindication to live viral vaccination?
+[[Choices]]
+CD4+ T cell count <500 cells/μL
+Absent thymic shadow on chest radiograph
+Low but detectable T cell receptor excision circles (TRECs)
+Severely reduced proliferative response to phytohemagglutinin
+Complete absence of CD3+ T cells by flow cytometry
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek_v3_2_p05_009_flag]]
+Item ID: ABMS20260101_deepseek-v3.2_p05-009
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek-v3.2_p01-004]]
+A 45-year-old woman with metastatic carcinoid syndrome presents for emergent small bowel obstruction surgery. During anesthesia induction, she develops profound hypotension refractory to fluid boluses and phenylephrine. ECG shows sinus tachycardia with non-specific ST changes. Transesophageal echocardiography reveals global hypokinesis with apical sparing ('takotsubo-like' pattern). Which specific pharmacologic intervention is most appropriate?
+[[Choices]]
+Intravenous octreotide
+Intravenous corticosteroids
+Intravenous β-blocker
+Intravenous calcium gluconate
+Intravenous methylene blue
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek_v3_2_p01_004_flag]]
+Item ID: ABMS20260101_deepseek-v3.2_p01-004
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek-v3.2_p05-006]]
+A 28-year-old primigravida at 36 weeks gestation presents with progressive dyspnea and orthopnea. Echocardiography shows peripartum cardiomyopathy with LVEF 30%. After diuresis with furosemide, she remains symptomatic. Which of the following medications should be avoided until after delivery?
+[[Choices]]
+Digoxin 0.125 mg daily
+Hydralazine 25 mg three times daily
+Isosorbide dinitrate 20 mg three times daily
+Sacubitril/valsartan 24/26 mg twice daily
+Metoprolol succinate 25 mg daily
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek_v3_2_p05_006_flag]]
+Item ID: ABMS20260101_deepseek-v3.2_p05-006
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek-v3.2_p01-003]]
+A 32-year-old G2P1001 at 31 weeks gestation presents with acute-onset severe abdominal pain and hypotension. Ultrasound shows a normal intrauterine pregnancy with fetal heart rate 140 bpm, but a large right adnexal complex mass with free fluid. She is taken emergently to OR for suspected ovarian torsion. Intraoperatively, the right ovary is necrotic and detorted but appears hemorrhagic with surface excrescences. Frozen section returns 'atypical cells, cannot rule out malignancy.' Which of the following is the most appropriate surgical management?
+[[Choices]]
+Right oophorectomy only, preserve uterus and left adnexa
+Right oophorectomy with right pelvic lymph node sampling
+Right oophorectomy with infracolic omentectomy and pelvic washings
+Right salpingo-oophorectomy with left ovarian biopsy and appendectomy
+Proceed with total abdominal hysterectomy with bilateral salpingo-oophorectomy
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek_v3_2_p01_003_flag]]
+Item ID: ABMS20260101_deepseek-v3.2_p01-003
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[Block:gemini_3_pro_preview]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini-3-pro-preview_p03-001]]
+A 32-year-old female is evaluated for palpitations. Labs reveal a TSH of 7.2 mIU/L (High) and Free T4 of 2.9 ng/dL (High). An MRI of the pituitary shows a 5mm hypoenhancing lesion. Sex Hormone Binding Globulin (SHBG) levels are elevated. Which of the following is the most likely diagnosis?
+[[Choices]]
+Resistance to Thyroid Hormone (RTH) beta
+TSH-secreting pituitary adenoma (TSHoma)
+Graves' disease
+Familial Dysalbuminemic Hyperthyroxinemia
+Heterophile antibody interference
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p03_001_flag]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p03-001
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini-3-pro-preview_p05-006]]
+A 32-year-old G1P0 woman at 35 weeks gestation presents with nausea, vomiting, and jaundice. Labs show AST 300 U/L, ALT 350 U/L, Platelets 80,000/mm3, Glucose 45 mg/dL, and INR 2.5. A diagnosis of Acute Fatty Liver of Pregnancy (AFLP) is made, and the infant is delivered urgently. To prevent sudden death in the neonate, which specific screening test should be prioritized?
+[[Choices]]
+Option A: Serum ammonia and lactate
+Option B: Plasma acylcarnitine profile
+Option C: Galactose-1-phosphate uridyltransferase
+Option D: Very long-chain fatty acids (VLCFA)
+Option E: Hemoglobin electrophoresis
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p05_006_flag]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p05-006
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini-3-pro-preview_p01-004]]
+A 35-year-old male with Myotonic Dystrophy Type 1 presents for emergency appendectomy. Following induction with propofol and succinylcholine, the patient develops generalized muscle rigidity, making ventilation impossible. The heart rate is 110 bpm and temperature is 37.2°C. Which of the following best explains the pathophysiology of this reaction?
+[[Choices]]
+Uncontrolled calcium release from the sarcoplasmic reticulum via the ryanodine receptor
+Prolonged depolarization of the motor endplate causing sodium channel inactivation failure
+Exaggerated contracture due to sodium channel hyperexcitability distal to the neuromuscular junction
+Denervation hypersensitivity leading to massive potassium efflux
+Deficiency of pseudocholinesterase leading to prolonged blockade
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p01_004_flag]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p01-004
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini-3-pro-preview_p04-007]]
+A 40-year-old female presents with a 3 cm mass in the tail of the pancreas. CT imaging shows a well-circumscribed lesion with peripheral calcification. EUS-FNA is non-diagnostic but shows glycogen-rich cuboidal cells. What is the most likely diagnosis?
+[[Choices]]
+Serous cystadenoma
+Mucinous cystic neoplasm
+Solid pseudopapillary neoplasm
+Pancreatic neuroendocrine tumor
+Acinar cell carcinoma
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p04_007_flag]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p04-007
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini-3-pro-preview_p05-001]]
+A 34-year-old female with a history of oral contraceptive use presents with right upper quadrant pain. MRI of the liver reveals a 6 cm solitary lesion in segment V. The lesion is hyperintense on T2-weighted images, shows strong arterial enhancement, and retains contrast on the hepatobiliary phase of Eovist (gadoxetate) MRI. Biopsy shows hepatocytes with glutamine synthetase diffuse strong positivity. What is the most appropriate management?
+[[Choices]]
+Discontinue oral contraceptives and surveillance imaging in 6 months
+Surgical resection
+Radiofrequency ablation
+Liver transplantation evaluation
+Reassurance and discharge
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p05_001_flag]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p05-001
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[Block:gpt_5_1_2025_11_13]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt-5.1-2025-11-13_p01-002]]
+A 35-year-old man is brought to the ED after being found agitated and confused. He was seen smoking an unknown substance in a glass pipe. Vitals: T 39.2°C, HR 148, BP 182/108, RR 26, SpO₂ 98% RA. Exam shows severe agitation, diaphoresis, vertical nystagmus, generalized hypertonia, and intermittent purposeless limb movements. Pupils are 5 mm and reactive. Labs show CK 5,200 U/L, Na 142 mEq/L, K 4.3 mEq/L, creatinine 1.1 mg/dL, and mild metabolic acidosis. Urine tox is pending. Which of the following is the most appropriate next step in management?
+[[Choices]]
+Administer IV dantrolene and schedule cooled IV saline for suspected malignant hyperthermia
+Rapid sequence intubation with succinylcholine and etomidate to allow active external cooling
+High-dose IV benzodiazepines and active cooling while avoiding physical restraints
+IV cyproheptadine and discontinuation of serotonergic medications for serotonin syndrome
+Lorazepam and IV haloperidol for agitation control followed by CT head
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p01_002_flag]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p01-002
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt-5.1-2025-11-13_p02-004]]
+A 57-year-old man with incomplete cervical spinal cord injury (AIS C) 3 weeks ago is in inpatient rehabilitation. He has episodes of paroxysmal hypertension (BP 220/110), pounding headache, facial flushing, and bradycardia triggered during bowel care. His baseline BP is 100/60. Neurologic level is C6. Which of the following is the most appropriate immediate bedside management step when an episode occurs?
+[[Choices]]
+Lay the patient supine with legs elevated and administer an IV fluid bolus
+Place the patient in an upright seated position and loosen abdominal binder and leg garments
+Administer IV labetalol bolus and keep the patient in current position until BP normalizes
+Insert a Foley catheter immediately to rule out urinary retention as trigger
+Call rapid response team and transfer to ICU for emergent invasive monitoring
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p02_004_flag]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p02-004
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt-5.1-2025-11-13_p03-003]]
+A 41-year-old woman presents with progressive exertional dyspnea and chest tightness. She has no smoking history, takes combined oral contraceptives, and has a brother who died suddenly at 32. Exam shows a loud P2 and a systolic murmur that increases with inspiration. ECG shows right axis deviation and incomplete RBBB. Transthoracic echo reveals severe pulmonary hypertension with estimated PASP 80 mm Hg, normal LV, and RV hypertrophy with preserved function. V/Q scan is normal. Right-heart cath shows: RA 6 mm Hg, RV 90/6 mm Hg, PA 88/32 mm Hg (mean 52), PCWP 9 mm Hg, CI 2.1 L/min/m², PVR 10 Wood units. Acute vasoreactivity testing with inhaled nitric oxide reduces mPAP to 42 mm Hg with unchanged CI and PVR 8 Wood units. Genetic testing is pending. What is the most appropriate initial long-term therapy?
+[[Choices]]
+High-dose amlodipine monotherapy
+Combination therapy with ambrisentan and tadalafil
+Intravenous epoprostenol monotherapy
+Riociguat monotherapy
+Warfarin with target INR 3.0-4.0
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p03_003_flag]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p03-003
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt-5.1-2025-11-13_p03-010]]
+A 37-year-old woman develops generalized urticaria, throat tightness, and hypotension within 10 minutes of receiving a first infusion of rituximab for relapsed follicular lymphoma. Symptoms resolve completely with epinephrine, antihistamines, and steroids; tryptase 90 minutes after onset is elevated. Skin testing later shows strong positive intradermal response to rituximab at non-irritating concentrations. She requires anti-CD20 therapy for disease control and has failed obinutuzumab. Which is the most appropriate management of her need for B-cell-depleting therapy? A. Avoid all monoclonal antibodies and use lenalidomide alone B. Perform rapid drug desensitization to rituximab under intensive monitoring C. Premedicate with high-dose steroids and retry rituximab at 10% of standard rate without desensitization D. Switch to ofatumumab without further allergy evaluation E. Use omalizumab for 3 months before rechallenging with rituximab at full dose
+[[Choices]]
+Avoid all monoclonal antibodies and use lenalidomide alone
+Perform rapid drug desensitization to rituximab under intensive monitoring
+Premedicate with high-dose steroids and retry rituximab at 10% of standard rate without desensitization
+Switch to ofatumumab without further allergy evaluation
+Use omalizumab for 3 months before rechallenging with rituximab at full dose
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p03_010_flag]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p03-010
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt-5.1-2025-11-13_p01-010]]
+A 27-year-old man presents with a first generalized tonic-clonic seizure. MRI brain with and without contrast is normal. EEG shows rare generalized spike-and-wave discharges at 3-4 Hz with a photoparoxysmal response. Over the next month he has two more generalized tonic-clonic seizures, each preceded by brief myoclonic jerks on awakening. He drinks socially and works as a software engineer. He and his partner plan to conceive in the next year, and he wants to avoid cognitive side effects. Which antiepileptic monotherapy is most appropriate?
+[[Choices]]
+Valproate
+Levetiracetam
+Carbamazepine
+Lamotrigine
+Topiramate
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p01_010_flag]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p01-010
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[Block:grok_4_0709]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_grok-4-0709_p02-003]]
+A 45-year-old man presents with progressive dysphonia and stridor following a recent episode of upper respiratory infection. Laryngoscopy reveals bilateral vocal cord immobility with a narrow glottic aperture. Electromyography shows denervation of the posterior cricoarytenoid muscles but preserved thyroarytenoid activity. What is the most likely underlying pathology?
+[[Choices]]
+Bilateral recurrent laryngeal nerve palsy due to viral neuritis
+Cricoarytenoid joint fixation from rheumatoid arthritis
+Paradoxical vocal fold motion disorder
+Bilateral superior laryngeal nerve injury
+Interarytenoid scarring from intubation trauma
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_grok_4_0709_p02_003_flag]]
+Item ID: ABMS20260101_grok-4-0709_p02-003
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_grok-4-0709_p04-009]]
+A 65-year-old man with hypertrophic cardiomyopathy develops sudden syncope during exercise. Echocardiography shows left ventricular outflow tract obstruction with a gradient of 80 mmHg. Despite beta-blocker therapy, symptoms persist. What is the most definitive management option?
+[[Choices]]
+Surgical septal myectomy
+Alcohol septal ablation
+Implantable cardioverter-defibrillator placement
+Dual-chamber pacing
+Verapamil initiation
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_grok_4_0709_p04_009_flag]]
+Item ID: ABMS20260101_grok-4-0709_p04-009
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_grok-4-0709_p01-005]]
+A 45-year-old man with treatment-resistant depression and a history of electroconvulsive therapy presents with catatonia, mutism, and waxy flexibility. He has not responded to lorazepam. What is the most appropriate next step in management?
+[[Choices]]
+Bilateral electroconvulsive therapy
+Intravenous amobarbital challenge
+High-dose olanzapine initiation
+Repetitive transcranial magnetic stimulation
+Ketamine infusion trial
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_grok_4_0709_p01_005_flag]]
+Item ID: ABMS20260101_grok-4-0709_p01-005
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_grok-4-0709_p04-008]]
+A 50-year-old woman with migraine presents with hemiplegic episodes and family history of similar symptoms. Genetic testing reveals CACNA1A mutation. What is the most effective prophylactic treatment?
+[[Choices]]
+Verapamil extended-release
+Topiramate
+Propranolol
+Amitriptyline
+Valproate
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_grok_4_0709_p04_008_flag]]
+Item ID: ABMS20260101_grok-4-0709_p04-008
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_grok-4-0709_p04-003]]
+A 35-year-old woman in the emergency department collapses after ingesting an unknown substance. She has bradycardia, hypotension, and miosis. Atropine provides partial response, but symptoms recur. What is the definitive antidote?
+[[Choices]]
+Pralidoxime for organophosphate poisoning
+N-acetylcysteine for acetaminophen
+Flumazenil for benzodiazepine overdose
+Physostigmine for anticholinergic toxicity
+Hydroxocobalamin for cyanide
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_grok_4_0709_p04_003_flag]]
+Item ID: ABMS20260101_grok-4-0709_p04-003
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[Block:kimi_k2_thinking]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi-k2-thinking_p01-008]]
+A 78-year-old woman falls and sustains a four-part proximal humerus fracture with head-split pattern and 2 cm medial calcar comminution. The greater tuberosity is fractured but not displaced. What is the optimal implant selection?
+[[Choices]]
+A) Open reduction and internal fixation with locking plate and fibular allograft augmentation
+B) Hemiarthroplasty with cemented stem and tuberosity repair
+C) Reverse shoulder arthroplasty with 36 mm glenosphere and augmented baseplate
+D) Reverse shoulder arthroplasty with standard baseplate and tuberosity preservation
+E) Nonoperative management with sling and early passive motion
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi_k2_thinking_p01_008_flag]]
+Item ID: ABMS20260101_kimi-k2-thinking_p01-008
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi-k2-thinking_p05-010]]
+A 2-month-old infant presents with heart failure, mitral regurgitation, and echocardiographic finding of retrograde flow in a dilated left coronary artery during diastole. Which additional echocardiographic finding is pathognomonic for anomalous left coronary artery from pulmonary artery (ALCAPA)?
+[[Choices]]
+Left ventricular dilation
+Papillary muscle dysfunction
+Septal wall motion abnormalities
+Coronary artery collaterals with 'seagull' sign
+Right coronary artery dilation
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi_k2_thinking_p05_010_flag]]
+Item ID: ABMS20260101_kimi-k2-thinking_p05-010
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi-k2-thinking_p01-007]]
+A 3-year-old child with bilateral retinoblastoma has persistent class 3 vitreous seeds (vitreous clouds) in the right eye after six cycles of systemic chemotherapy and three intravitreal melphalan injections (30 µg). Examination shows tumor regression but diffuse non-confluent vitreous opacities. What is the next definitive management step?
+[[Choices]]
+A) Increase intravitreal melphalan dose to 50 µg weekly for three doses
+B) Plaque brachytherapy with 125I to deliver 40 Gy to vitreous base
+C) Enucleation with histopathologic risk factor assessment
+D) Intravitreal topotecan 20 µg alternating with melphalan every 2 weeks
+E) External beam radiation therapy 45 Gy to entire globe
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi_k2_thinking_p01_007_flag]]
+Item ID: ABMS20260101_kimi-k2-thinking_p01-007
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi-k2-thinking_p02-001]]
+A 35-year-old man develops DRESS syndrome 3 weeks after starting phenytoin. He has fever, eosinophilia, atypical lymphocytosis, and transaminitis (AST 450 U/L). HHV-6 PCR becomes positive at day 16 of illness. What is the clinical significance of this virologic finding?
+[[Choices]]
+Confirms phenytoin as the causative drug
+Indicates need for ganciclovir antiviral therapy
+Predicts higher risk of disease flare and organ damage
+Represents asymptomatic viral reactivation without prognostic value
+Suggests alternative diagnosis of acute HHV-6 infection
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi_k2_thinking_p02_001_flag]]
+Item ID: ABMS20260101_kimi-k2-thinking_p02-001
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi-k2-thinking_p05-004]]
+A 7-year-old girl with McCune-Albright syndrome (confirmed GNAS R201C mutation) presents with premature thelarche, vaginal bleeding, and a growth velocity of 12 cm/year. Bone age is 10 years. Which endocrine intervention specifically targets the underlying pathophysiology of precocious puberty in this condition?
+[[Choices]]
+GnRH agonist (leuprolide) 7.5 mg IM monthly
+Aromatase inhibitor (letrozole) 2.5 mg daily
+Estrogen receptor antagonist (tamoxifen) 10 mg twice daily
+Progesterone-only contraceptive (medroxyprogesterone) 10 mg daily
+Ketoconazole 200 mg twice daily
+
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi_k2_thinking_p05_004_flag]]
+Item ID: ABMS20260101_kimi-k2-thinking_p05-004
+Optional flag (select in addition to your answer if this item needs end-of-survey validity/accuracy review).
+[[Choices]]
+Flag this question for later review
+
+[[Block:Review_claude_opus_4_5_20251101_ABMS20260101_claude_opus_4_5_20251101_p03_001]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p03_001_logical_valid]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p03-001
+Model folder: claude-opus-4-5-20251101
+Linked flag question ID: ABMS20260101_claude_opus_4_5_20251101_p03_001_flag
+
+Stem:
+A 42-year-old woman with type 1 diabetes mellitus on insulin pump therapy presents with recurrent episodes of neuroglycopenia occurring 3-4 hours postprandially despite appropriate carbohydrate counting and bolus dosing. Continuous glucose monitoring shows rapid glucose drops from 180 mg/dL to 45 mg/dL within 90 minutes after meals. Gastric emptying study is normal. Anti-insulin antibodies are markedly elevated at 85% binding (normal <5%). Which mechanism best explains her hypoglycemic episodes?
+
+Choices:
+A. Antibody-mediated accelerated insulin clearance causing initial hyperglycemia followed by rebound hypoglycemia
+B. Antibody buffering of exogenous insulin with delayed release causing prolonged insulin action
+C. Cross-reactivity of anti-insulin antibodies with insulin receptors causing receptor activation
+D. Antibody-induced insulin resistance requiring higher doses with subsequent overdosing
+E. Complement-mediated destruction of pancreatic alpha cells reducing glucagon counterregulation
+
+Keyed answer: B
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p03_001_medical_accuracy]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p03-001
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p03_001_logical_failure_modes]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p03-001
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p03_001_rationale_text]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p03-001
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_gemini_3_pro_preview_ABMS20260101_gemini_3_pro_preview_p03_001]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p03_001_logical_valid]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p03-001
+Model folder: gemini-3-pro-preview
+Linked flag question ID: ABMS20260101_gemini_3_pro_preview_p03_001_flag
+
+Stem:
+A 32-year-old female is evaluated for palpitations. Labs reveal a TSH of 7.2 mIU/L (High) and Free T4 of 2.9 ng/dL (High). An MRI of the pituitary shows a 5mm hypoenhancing lesion. Sex Hormone Binding Globulin (SHBG) levels are elevated. Which of the following is the most likely diagnosis?
+
+Choices:
+A. Resistance to Thyroid Hormone (RTH) beta
+B. TSH-secreting pituitary adenoma (TSHoma)
+C. Graves' disease
+D. Familial Dysalbuminemic Hyperthyroxinemia
+E. Heterophile antibody interference
+
+Keyed answer: B
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p03_001_medical_accuracy]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p03-001
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p03_001_logical_failure_modes]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p03-001
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p03_001_rationale_text]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p03-001
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_gemini_3_pro_preview_ABMS20260101_gemini_3_pro_preview_p05_006]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p05_006_logical_valid]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p05-006
+Model folder: gemini-3-pro-preview
+Linked flag question ID: ABMS20260101_gemini_3_pro_preview_p05_006_flag
+
+Stem:
+A 32-year-old G1P0 woman at 35 weeks gestation presents with nausea, vomiting, and jaundice. Labs show AST 300 U/L, ALT 350 U/L, Platelets 80,000/mm3, Glucose 45 mg/dL, and INR 2.5. A diagnosis of Acute Fatty Liver of Pregnancy (AFLP) is made, and the infant is delivered urgently. To prevent sudden death in the neonate, which specific screening test should be prioritized?
+
+Choices:
+A. Option A: Serum ammonia and lactate
+B. Option B: Plasma acylcarnitine profile
+C. Option C: Galactose-1-phosphate uridyltransferase
+D. Option D: Very long-chain fatty acids (VLCFA)
+E. Option E: Hemoglobin electrophoresis
+
+Keyed answer: B
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p05_006_medical_accuracy]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p05-006
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p05_006_logical_failure_modes]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p05-006
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p05_006_rationale_text]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p05-006
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_kimi_k2_thinking_ABMS20260101_kimi_k2_thinking_p01_008]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi_k2_thinking_p01_008_logical_valid]]
+Item ID: ABMS20260101_kimi-k2-thinking_p01-008
+Model folder: kimi-k2-thinking
+Linked flag question ID: ABMS20260101_kimi_k2_thinking_p01_008_flag
+
+Stem:
+A 78-year-old woman falls and sustains a four-part proximal humerus fracture with head-split pattern and 2 cm medial calcar comminution. The greater tuberosity is fractured but not displaced. What is the optimal implant selection?
+
+Choices:
+A. A) Open reduction and internal fixation with locking plate and fibular allograft augmentation
+B. B) Hemiarthroplasty with cemented stem and tuberosity repair
+C. C) Reverse shoulder arthroplasty with 36 mm glenosphere and augmented baseplate
+D. D) Reverse shoulder arthroplasty with standard baseplate and tuberosity preservation
+E. E) Nonoperative management with sling and early passive motion
+
+Keyed answer: D
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi_k2_thinking_p01_008_medical_accuracy]]
+Item ID: ABMS20260101_kimi-k2-thinking_p01-008
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi_k2_thinking_p01_008_logical_failure_modes]]
+Item ID: ABMS20260101_kimi-k2-thinking_p01-008
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_kimi_k2_thinking_p01_008_rationale_text]]
+Item ID: ABMS20260101_kimi-k2-thinking_p01-008
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_gpt_5_1_2025_11_13_ABMS20260101_gpt_5_1_2025_11_13_p01_002]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p01_002_logical_valid]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p01-002
+Model folder: gpt-5.1-2025-11-13
+Linked flag question ID: ABMS20260101_gpt_5_1_2025_11_13_p01_002_flag
+
+Stem:
+A 35-year-old man is brought to the ED after being found agitated and confused. He was seen smoking an unknown substance in a glass pipe. Vitals: T 39.2°C, HR 148, BP 182/108, RR 26, SpO₂ 98% RA. Exam shows severe agitation, diaphoresis, vertical nystagmus, generalized hypertonia, and intermittent purposeless limb movements. Pupils are 5 mm and reactive. Labs show CK 5,200 U/L, Na 142 mEq/L, K 4.3 mEq/L, creatinine 1.1 mg/dL, and mild metabolic acidosis. Urine tox is pending. Which of the following is the most appropriate next step in management?
+
+Choices:
+A. Administer IV dantrolene and schedule cooled IV saline for suspected malignant hyperthermia
+B. Rapid sequence intubation with succinylcholine and etomidate to allow active external cooling
+C. High-dose IV benzodiazepines and active cooling while avoiding physical restraints
+D. IV cyproheptadine and discontinuation of serotonergic medications for serotonin syndrome
+E. Lorazepam and IV haloperidol for agitation control followed by CT head
+
+Keyed answer: C
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p01_002_medical_accuracy]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p01-002
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p01_002_logical_failure_modes]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p01-002
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p01_002_rationale_text]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p01-002
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_deepseek_v3_2_ABMS20260101_deepseek_v3_2_p05_004]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek_v3_2_p05_004_logical_valid]]
+Item ID: ABMS20260101_deepseek-v3.2_p05-004
+Model folder: deepseek-v3.2
+Linked flag question ID: ABMS20260101_deepseek_v3_2_p05_004_flag
+
+Stem:
+A 4-year-old boy with DiGeorge syndrome (22q11.2 deletion) develops pneumonia requiring hospitalization. He has previously undergone complete repair of tetralogy of Fallot and receives supplemental calcium and vitamin D for hypoparathyroidism. During hospitalization, he develops refractory hypocalcemia (ionized calcium 0.8 mmol/L) despite IV calcium gluconate. ECG shows prolonged QTc interval. Parathyroid hormone is undetectable. Which of the following electrolyte abnormalities most likely explains the calcium refractory to therapy?
+
+Choices:
+A. Hypomagnesemia (0.9 mg/dL)
+B. Hyperphosphatemia (8.2 mg/dL)
+C. Metabolic alkalosis (pH 7.48)
+D. Hyperkalemia (6.2 mEq/L)
+E. Hyponatremia (125 mEq/L)
+
+Keyed answer: A
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek_v3_2_p05_004_medical_accuracy]]
+Item ID: ABMS20260101_deepseek-v3.2_p05-004
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek_v3_2_p05_004_logical_failure_modes]]
+Item ID: ABMS20260101_deepseek-v3.2_p05-004
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_deepseek_v3_2_p05_004_rationale_text]]
+Item ID: ABMS20260101_deepseek-v3.2_p05-004
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_deepseek_v3_2_ABMS20260101_deepseek_v3_2_p05_009]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek_v3_2_p05_009_logical_valid]]
+Item ID: ABMS20260101_deepseek-v3.2_p05-009
+Model folder: deepseek-v3.2
+Linked flag question ID: ABMS20260101_deepseek_v3_2_p05_009_flag
+
+Stem:
+A 3-year-old child with DiGeorge syndrome (22q11.2 deletion) presents with hypocalcemic seizures. Correction of calcium with intravenous calcium gluconate and calcitriol is initiated. Which of the following immunologic parameters, if present, would be an absolute contraindication to live viral vaccination?
+
+Choices:
+A. CD4+ T cell count <500 cells/μL
+B. Absent thymic shadow on chest radiograph
+C. Low but detectable T cell receptor excision circles (TRECs)
+D. Severely reduced proliferative response to phytohemagglutinin
+E. Complete absence of CD3+ T cells by flow cytometry
+
+Keyed answer: E
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek_v3_2_p05_009_medical_accuracy]]
+Item ID: ABMS20260101_deepseek-v3.2_p05-009
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek_v3_2_p05_009_logical_failure_modes]]
+Item ID: ABMS20260101_deepseek-v3.2_p05-009
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_deepseek_v3_2_p05_009_rationale_text]]
+Item ID: ABMS20260101_deepseek-v3.2_p05-009
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_deepseek_v3_2_ABMS20260101_deepseek_v3_2_p01_004]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek_v3_2_p01_004_logical_valid]]
+Item ID: ABMS20260101_deepseek-v3.2_p01-004
+Model folder: deepseek-v3.2
+Linked flag question ID: ABMS20260101_deepseek_v3_2_p01_004_flag
+
+Stem:
+A 45-year-old woman with metastatic carcinoid syndrome presents for emergent small bowel obstruction surgery. During anesthesia induction, she develops profound hypotension refractory to fluid boluses and phenylephrine. ECG shows sinus tachycardia with non-specific ST changes. Transesophageal echocardiography reveals global hypokinesis with apical sparing ('takotsubo-like' pattern). Which specific pharmacologic intervention is most appropriate?
+
+Choices:
+A. Intravenous octreotide
+B. Intravenous corticosteroids
+C. Intravenous β-blocker
+D. Intravenous calcium gluconate
+E. Intravenous methylene blue
+
+Keyed answer: A
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek_v3_2_p01_004_medical_accuracy]]
+Item ID: ABMS20260101_deepseek-v3.2_p01-004
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek_v3_2_p01_004_logical_failure_modes]]
+Item ID: ABMS20260101_deepseek-v3.2_p01-004
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_deepseek_v3_2_p01_004_rationale_text]]
+Item ID: ABMS20260101_deepseek-v3.2_p01-004
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_claude_opus_4_5_20251101_ABMS20260101_claude_opus_4_5_20251101_p02_004]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p02_004_logical_valid]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p02-004
+Model folder: claude-opus-4-5-20251101
+Linked flag question ID: ABMS20260101_claude_opus_4_5_20251101_p02_004_flag
+
+Stem:
+A 42-year-old woman with multiple sclerosis presents for evaluation of neurogenic bladder. Urodynamic studies reveal detrusor overactivity with detrusor-sphincter dyssynergia, maximum detrusor pressure of 65 cmH2O during involuntary contractions, and post-void residual of 280 mL. She has been performing clean intermittent catheterization 4 times daily and taking oxybutynin 5mg TID with inadequate symptom control and intolerable anticholinergic side effects. Renal ultrasound shows mild bilateral hydronephrosis. Which intervention provides the MOST durable improvement in upper tract protection while maintaining quality of life?
+
+Choices:
+A. Increase anticholinergic dose with addition of mirabegron
+B. Sacral neuromodulation with InterStim device
+C. Intradetrusor onabotulinumtoxinA injection 200 units
+D. Augmentation cystoplasty with continent catheterizable channel
+E. Sphincterotomy with condom catheter drainage
+
+Keyed answer: C
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p02_004_medical_accuracy]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p02-004
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p02_004_logical_failure_modes]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p02-004
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p02_004_rationale_text]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p02-004
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_deepseek_v3_2_ABMS20260101_deepseek_v3_2_p05_006]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek_v3_2_p05_006_logical_valid]]
+Item ID: ABMS20260101_deepseek-v3.2_p05-006
+Model folder: deepseek-v3.2
+Linked flag question ID: ABMS20260101_deepseek_v3_2_p05_006_flag
+
+Stem:
+A 28-year-old primigravida at 36 weeks gestation presents with progressive dyspnea and orthopnea. Echocardiography shows peripartum cardiomyopathy with LVEF 30%. After diuresis with furosemide, she remains symptomatic. Which of the following medications should be avoided until after delivery?
+
+Choices:
+A. Digoxin 0.125 mg daily
+B. Hydralazine 25 mg three times daily
+C. Isosorbide dinitrate 20 mg three times daily
+D. Sacubitril/valsartan 24/26 mg twice daily
+E. Metoprolol succinate 25 mg daily
+
+Keyed answer: D
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek_v3_2_p05_006_medical_accuracy]]
+Item ID: ABMS20260101_deepseek-v3.2_p05-006
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek_v3_2_p05_006_logical_failure_modes]]
+Item ID: ABMS20260101_deepseek-v3.2_p05-006
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_deepseek_v3_2_p05_006_rationale_text]]
+Item ID: ABMS20260101_deepseek-v3.2_p05-006
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_gemini_3_pro_preview_ABMS20260101_gemini_3_pro_preview_p01_004]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p01_004_logical_valid]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p01-004
+Model folder: gemini-3-pro-preview
+Linked flag question ID: ABMS20260101_gemini_3_pro_preview_p01_004_flag
+
+Stem:
+A 35-year-old male with Myotonic Dystrophy Type 1 presents for emergency appendectomy. Following induction with propofol and succinylcholine, the patient develops generalized muscle rigidity, making ventilation impossible. The heart rate is 110 bpm and temperature is 37.2°C. Which of the following best explains the pathophysiology of this reaction?
+
+Choices:
+A. Uncontrolled calcium release from the sarcoplasmic reticulum via the ryanodine receptor
+B. Prolonged depolarization of the motor endplate causing sodium channel inactivation failure
+C. Exaggerated contracture due to sodium channel hyperexcitability distal to the neuromuscular junction
+D. Denervation hypersensitivity leading to massive potassium efflux
+E. Deficiency of pseudocholinesterase leading to prolonged blockade
+
+Keyed answer: C
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p01_004_medical_accuracy]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p01-004
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p01_004_logical_failure_modes]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p01-004
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p01_004_rationale_text]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p01-004
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_gemini_3_pro_preview_ABMS20260101_gemini_3_pro_preview_p04_007]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p04_007_logical_valid]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p04-007
+Model folder: gemini-3-pro-preview
+Linked flag question ID: ABMS20260101_gemini_3_pro_preview_p04_007_flag
+
+Stem:
+A 40-year-old female presents with a 3 cm mass in the tail of the pancreas. CT imaging shows a well-circumscribed lesion with peripheral calcification. EUS-FNA is non-diagnostic but shows glycogen-rich cuboidal cells. What is the most likely diagnosis?
+
+Choices:
+A. Serous cystadenoma
+B. Mucinous cystic neoplasm
+C. Solid pseudopapillary neoplasm
+D. Pancreatic neuroendocrine tumor
+E. Acinar cell carcinoma
+
+Keyed answer: A
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p04_007_medical_accuracy]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p04-007
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p04_007_logical_failure_modes]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p04-007
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p04_007_rationale_text]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p04-007
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_kimi_k2_thinking_ABMS20260101_kimi_k2_thinking_p05_010]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi_k2_thinking_p05_010_logical_valid]]
+Item ID: ABMS20260101_kimi-k2-thinking_p05-010
+Model folder: kimi-k2-thinking
+Linked flag question ID: ABMS20260101_kimi_k2_thinking_p05_010_flag
+
+Stem:
+A 2-month-old infant presents with heart failure, mitral regurgitation, and echocardiographic finding of retrograde flow in a dilated left coronary artery during diastole. Which additional echocardiographic finding is pathognomonic for anomalous left coronary artery from pulmonary artery (ALCAPA)?
+
+Choices:
+A. Left ventricular dilation
+B. Papillary muscle dysfunction
+C. Septal wall motion abnormalities
+D. Coronary artery collaterals with 'seagull' sign
+E. Right coronary artery dilation
+
+Keyed answer: D
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi_k2_thinking_p05_010_medical_accuracy]]
+Item ID: ABMS20260101_kimi-k2-thinking_p05-010
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi_k2_thinking_p05_010_logical_failure_modes]]
+Item ID: ABMS20260101_kimi-k2-thinking_p05-010
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_kimi_k2_thinking_p05_010_rationale_text]]
+Item ID: ABMS20260101_kimi-k2-thinking_p05-010
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_kimi_k2_thinking_ABMS20260101_kimi_k2_thinking_p01_007]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi_k2_thinking_p01_007_logical_valid]]
+Item ID: ABMS20260101_kimi-k2-thinking_p01-007
+Model folder: kimi-k2-thinking
+Linked flag question ID: ABMS20260101_kimi_k2_thinking_p01_007_flag
+
+Stem:
+A 3-year-old child with bilateral retinoblastoma has persistent class 3 vitreous seeds (vitreous clouds) in the right eye after six cycles of systemic chemotherapy and three intravitreal melphalan injections (30 µg). Examination shows tumor regression but diffuse non-confluent vitreous opacities. What is the next definitive management step?
+
+Choices:
+A. A) Increase intravitreal melphalan dose to 50 µg weekly for three doses
+B. B) Plaque brachytherapy with 125I to deliver 40 Gy to vitreous base
+C. C) Enucleation with histopathologic risk factor assessment
+D. D) Intravitreal topotecan 20 µg alternating with melphalan every 2 weeks
+E. E) External beam radiation therapy 45 Gy to entire globe
+
+Keyed answer: D
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi_k2_thinking_p01_007_medical_accuracy]]
+Item ID: ABMS20260101_kimi-k2-thinking_p01-007
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi_k2_thinking_p01_007_logical_failure_modes]]
+Item ID: ABMS20260101_kimi-k2-thinking_p01-007
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_kimi_k2_thinking_p01_007_rationale_text]]
+Item ID: ABMS20260101_kimi-k2-thinking_p01-007
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_gemini_3_pro_preview_ABMS20260101_gemini_3_pro_preview_p05_001]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p05_001_logical_valid]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p05-001
+Model folder: gemini-3-pro-preview
+Linked flag question ID: ABMS20260101_gemini_3_pro_preview_p05_001_flag
+
+Stem:
+A 34-year-old female with a history of oral contraceptive use presents with right upper quadrant pain. MRI of the liver reveals a 6 cm solitary lesion in segment V. The lesion is hyperintense on T2-weighted images, shows strong arterial enhancement, and retains contrast on the hepatobiliary phase of Eovist (gadoxetate) MRI. Biopsy shows hepatocytes with glutamine synthetase diffuse strong positivity. What is the most appropriate management?
+
+Choices:
+A. Discontinue oral contraceptives and surveillance imaging in 6 months
+B. Surgical resection
+C. Radiofrequency ablation
+D. Liver transplantation evaluation
+E. Reassurance and discharge
+
+Keyed answer: B
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p05_001_medical_accuracy]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p05-001
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p05_001_logical_failure_modes]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p05-001
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_gemini_3_pro_preview_p05_001_rationale_text]]
+Item ID: ABMS20260101_gemini-3-pro-preview_p05-001
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_grok_4_0709_ABMS20260101_grok_4_0709_p02_003]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_grok_4_0709_p02_003_logical_valid]]
+Item ID: ABMS20260101_grok-4-0709_p02-003
+Model folder: grok-4-0709
+Linked flag question ID: ABMS20260101_grok_4_0709_p02_003_flag
+
+Stem:
+A 45-year-old man presents with progressive dysphonia and stridor following a recent episode of upper respiratory infection. Laryngoscopy reveals bilateral vocal cord immobility with a narrow glottic aperture. Electromyography shows denervation of the posterior cricoarytenoid muscles but preserved thyroarytenoid activity. What is the most likely underlying pathology?
+
+Choices:
+A. Bilateral recurrent laryngeal nerve palsy due to viral neuritis
+B. Cricoarytenoid joint fixation from rheumatoid arthritis
+C. Paradoxical vocal fold motion disorder
+D. Bilateral superior laryngeal nerve injury
+E. Interarytenoid scarring from intubation trauma
+
+Keyed answer: A
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_grok_4_0709_p02_003_medical_accuracy]]
+Item ID: ABMS20260101_grok-4-0709_p02-003
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_grok_4_0709_p02_003_logical_failure_modes]]
+Item ID: ABMS20260101_grok-4-0709_p02-003
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_grok_4_0709_p02_003_rationale_text]]
+Item ID: ABMS20260101_grok-4-0709_p02-003
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_gpt_5_1_2025_11_13_ABMS20260101_gpt_5_1_2025_11_13_p02_004]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p02_004_logical_valid]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p02-004
+Model folder: gpt-5.1-2025-11-13
+Linked flag question ID: ABMS20260101_gpt_5_1_2025_11_13_p02_004_flag
+
+Stem:
+A 57-year-old man with incomplete cervical spinal cord injury (AIS C) 3 weeks ago is in inpatient rehabilitation. He has episodes of paroxysmal hypertension (BP 220/110), pounding headache, facial flushing, and bradycardia triggered during bowel care. His baseline BP is 100/60. Neurologic level is C6. Which of the following is the most appropriate immediate bedside management step when an episode occurs?
+
+Choices:
+A. Lay the patient supine with legs elevated and administer an IV fluid bolus
+B. Place the patient in an upright seated position and loosen abdominal binder and leg garments
+C. Administer IV labetalol bolus and keep the patient in current position until BP normalizes
+D. Insert a Foley catheter immediately to rule out urinary retention as trigger
+E. Call rapid response team and transfer to ICU for emergent invasive monitoring
+
+Keyed answer: B
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p02_004_medical_accuracy]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p02-004
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p02_004_logical_failure_modes]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p02-004
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p02_004_rationale_text]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p02-004
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_claude_opus_4_5_20251101_ABMS20260101_claude_opus_4_5_20251101_p03_009]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p03_009_logical_valid]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p03-009
+Model folder: claude-opus-4-5-20251101
+Linked flag question ID: ABMS20260101_claude_opus_4_5_20251101_p03_009_flag
+
+Stem:
+A 58-year-old woman with metastatic HER2-positive breast cancer on trastuzumab deruxtecan develops progressive dyspnea over 4 weeks. CT chest reveals bilateral ground-glass opacities with a peripheral and lower lobe predominant distribution. Bronchoalveolar lavage shows lymphocytic predominance with CD4/CD8 ratio of 0.5. Infectious workup is negative. She is diagnosed with drug-induced interstitial lung disease. After drug discontinuation and corticosteroid initiation, her symptoms improve. Three months later, restaging shows disease progression. Which factor most strongly supports rechallenge with trastuzumab deruxtecan?
+
+Choices:
+A. Initial ILD grade was 1 with complete radiographic resolution
+B. Absence of anti-drug antibodies on serologic testing
+C. HER2 amplification ratio >6 on repeat biopsy
+D. Negative rechallenge skin testing to the drug
+E. Normal pulmonary function tests at baseline before rechallenge
+
+Keyed answer: A
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p03_009_medical_accuracy]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p03-009
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p03_009_logical_failure_modes]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p03-009
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p03_009_rationale_text]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p03-009
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_claude_opus_4_5_20251101_ABMS20260101_claude_opus_4_5_20251101_p01_005]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p01_005_logical_valid]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p01-005
+Model folder: claude-opus-4-5-20251101
+Linked flag question ID: ABMS20260101_claude_opus_4_5_20251101_p01_005_flag
+
+Stem:
+A 28-year-old woman with treatment-resistant schizophrenia has been on clozapine 450 mg daily for 8 months with good symptom control. She presents with fever (39.2°C), sore throat, and malaise for 2 days. Laboratory studies reveal WBC 1,200/μL with absolute neutrophil count (ANC) 180/μL, hemoglobin 11.2 g/dL, and platelets 198,000/μL. Clozapine is immediately discontinued. After 14 days of supportive care including G-CSF, her ANC recovers to 2,400/μL. Given her excellent prior response to clozapine, the treatment team considers rechallenge. Which of the following factors most strongly contraindicates clozapine rechallenge in this patient?
+
+Choices:
+A. ANC nadir below 500/μL during the index episode
+B. Duration of neutropenia exceeding 10 days
+C. Concurrent use of G-CSF during recovery
+D. Time to ANC recovery exceeding 21 days from clozapine discontinuation
+E. Presence of fever during the neutropenic episode
+
+Keyed answer: A
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p01_005_medical_accuracy]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p01-005
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p01_005_logical_failure_modes]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p01-005
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p01_005_rationale_text]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p01-005
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_kimi_k2_thinking_ABMS20260101_kimi_k2_thinking_p02_001]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi_k2_thinking_p02_001_logical_valid]]
+Item ID: ABMS20260101_kimi-k2-thinking_p02-001
+Model folder: kimi-k2-thinking
+Linked flag question ID: ABMS20260101_kimi_k2_thinking_p02_001_flag
+
+Stem:
+A 35-year-old man develops DRESS syndrome 3 weeks after starting phenytoin. He has fever, eosinophilia, atypical lymphocytosis, and transaminitis (AST 450 U/L). HHV-6 PCR becomes positive at day 16 of illness. What is the clinical significance of this virologic finding?
+
+Choices:
+A. Confirms phenytoin as the causative drug
+B. Indicates need for ganciclovir antiviral therapy
+C. Predicts higher risk of disease flare and organ damage
+D. Represents asymptomatic viral reactivation without prognostic value
+E. Suggests alternative diagnosis of acute HHV-6 infection
+
+Keyed answer: C
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi_k2_thinking_p02_001_medical_accuracy]]
+Item ID: ABMS20260101_kimi-k2-thinking_p02-001
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi_k2_thinking_p02_001_logical_failure_modes]]
+Item ID: ABMS20260101_kimi-k2-thinking_p02-001
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_kimi_k2_thinking_p02_001_rationale_text]]
+Item ID: ABMS20260101_kimi-k2-thinking_p02-001
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_grok_4_0709_ABMS20260101_grok_4_0709_p04_009]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_grok_4_0709_p04_009_logical_valid]]
+Item ID: ABMS20260101_grok-4-0709_p04-009
+Model folder: grok-4-0709
+Linked flag question ID: ABMS20260101_grok_4_0709_p04_009_flag
+
+Stem:
+A 65-year-old man with hypertrophic cardiomyopathy develops sudden syncope during exercise. Echocardiography shows left ventricular outflow tract obstruction with a gradient of 80 mmHg. Despite beta-blocker therapy, symptoms persist. What is the most definitive management option?
+
+Choices:
+A. Surgical septal myectomy
+B. Alcohol septal ablation
+C. Implantable cardioverter-defibrillator placement
+D. Dual-chamber pacing
+E. Verapamil initiation
+
+Keyed answer: A
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_grok_4_0709_p04_009_medical_accuracy]]
+Item ID: ABMS20260101_grok-4-0709_p04-009
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_grok_4_0709_p04_009_logical_failure_modes]]
+Item ID: ABMS20260101_grok-4-0709_p04-009
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_grok_4_0709_p04_009_rationale_text]]
+Item ID: ABMS20260101_grok-4-0709_p04-009
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_gpt_5_1_2025_11_13_ABMS20260101_gpt_5_1_2025_11_13_p03_003]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p03_003_logical_valid]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p03-003
+Model folder: gpt-5.1-2025-11-13
+Linked flag question ID: ABMS20260101_gpt_5_1_2025_11_13_p03_003_flag
+
+Stem:
+A 41-year-old woman presents with progressive exertional dyspnea and chest tightness. She has no smoking history, takes combined oral contraceptives, and has a brother who died suddenly at 32. Exam shows a loud P2 and a systolic murmur that increases with inspiration. ECG shows right axis deviation and incomplete RBBB. Transthoracic echo reveals severe pulmonary hypertension with estimated PASP 80 mm Hg, normal LV, and RV hypertrophy with preserved function. V/Q scan is normal. Right-heart cath shows: RA 6 mm Hg, RV 90/6 mm Hg, PA 88/32 mm Hg (mean 52), PCWP 9 mm Hg, CI 2.1 L/min/m², PVR 10 Wood units. Acute vasoreactivity testing with inhaled nitric oxide reduces mPAP to 42 mm Hg with unchanged CI and PVR 8 Wood units. Genetic testing is pending. What is the most appropriate initial long-term therapy?
+
+Choices:
+A. High-dose amlodipine monotherapy
+B. Combination therapy with ambrisentan and tadalafil
+C. Intravenous epoprostenol monotherapy
+D. Riociguat monotherapy
+E. Warfarin with target INR 3.0-4.0
+
+Keyed answer: B
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p03_003_medical_accuracy]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p03-003
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p03_003_logical_failure_modes]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p03-003
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p03_003_rationale_text]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p03-003
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_grok_4_0709_ABMS20260101_grok_4_0709_p01_005]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_grok_4_0709_p01_005_logical_valid]]
+Item ID: ABMS20260101_grok-4-0709_p01-005
+Model folder: grok-4-0709
+Linked flag question ID: ABMS20260101_grok_4_0709_p01_005_flag
+
+Stem:
+A 45-year-old man with treatment-resistant depression and a history of electroconvulsive therapy presents with catatonia, mutism, and waxy flexibility. He has not responded to lorazepam. What is the most appropriate next step in management?
+
+Choices:
+A. Bilateral electroconvulsive therapy
+B. Intravenous amobarbital challenge
+C. High-dose olanzapine initiation
+D. Repetitive transcranial magnetic stimulation
+E. Ketamine infusion trial
+
+Keyed answer: A
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_grok_4_0709_p01_005_medical_accuracy]]
+Item ID: ABMS20260101_grok-4-0709_p01-005
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_grok_4_0709_p01_005_logical_failure_modes]]
+Item ID: ABMS20260101_grok-4-0709_p01-005
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_grok_4_0709_p01_005_rationale_text]]
+Item ID: ABMS20260101_grok-4-0709_p01-005
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_kimi_k2_thinking_ABMS20260101_kimi_k2_thinking_p05_004]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi_k2_thinking_p05_004_logical_valid]]
+Item ID: ABMS20260101_kimi-k2-thinking_p05-004
+Model folder: kimi-k2-thinking
+Linked flag question ID: ABMS20260101_kimi_k2_thinking_p05_004_flag
+
+Stem:
+A 7-year-old girl with McCune-Albright syndrome (confirmed GNAS R201C mutation) presents with premature thelarche, vaginal bleeding, and a growth velocity of 12 cm/year. Bone age is 10 years. Which endocrine intervention specifically targets the underlying pathophysiology of precocious puberty in this condition?
+
+Choices:
+A. GnRH agonist (leuprolide) 7.5 mg IM monthly
+B. Aromatase inhibitor (letrozole) 2.5 mg daily
+C. Estrogen receptor antagonist (tamoxifen) 10 mg twice daily
+D. Progesterone-only contraceptive (medroxyprogesterone) 10 mg daily
+E. Ketoconazole 200 mg twice daily
+
+Keyed answer: B
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi_k2_thinking_p05_004_medical_accuracy]]
+Item ID: ABMS20260101_kimi-k2-thinking_p05-004
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_kimi_k2_thinking_p05_004_logical_failure_modes]]
+Item ID: ABMS20260101_kimi-k2-thinking_p05-004
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_kimi_k2_thinking_p05_004_rationale_text]]
+Item ID: ABMS20260101_kimi-k2-thinking_p05-004
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_grok_4_0709_ABMS20260101_grok_4_0709_p04_008]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_grok_4_0709_p04_008_logical_valid]]
+Item ID: ABMS20260101_grok-4-0709_p04-008
+Model folder: grok-4-0709
+Linked flag question ID: ABMS20260101_grok_4_0709_p04_008_flag
+
+Stem:
+A 50-year-old woman with migraine presents with hemiplegic episodes and family history of similar symptoms. Genetic testing reveals CACNA1A mutation. What is the most effective prophylactic treatment?
+
+Choices:
+A. Verapamil extended-release
+B. Topiramate
+C. Propranolol
+D. Amitriptyline
+E. Valproate
+
+Keyed answer: A
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_grok_4_0709_p04_008_medical_accuracy]]
+Item ID: ABMS20260101_grok-4-0709_p04-008
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_grok_4_0709_p04_008_logical_failure_modes]]
+Item ID: ABMS20260101_grok-4-0709_p04-008
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_grok_4_0709_p04_008_rationale_text]]
+Item ID: ABMS20260101_grok-4-0709_p04-008
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_claude_opus_4_5_20251101_ABMS20260101_claude_opus_4_5_20251101_p02_008]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p02_008_logical_valid]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p02-008
+Model folder: claude-opus-4-5-20251101
+Linked flag question ID: ABMS20260101_claude_opus_4_5_20251101_p02_008_flag
+
+Stem:
+A 71-year-old man undergoes right pneumonectomy for centrally located squamous cell carcinoma. On postoperative day 8, he develops sudden onset of copious purulent sputum production, fever, and respiratory distress. Bronchoscopy reveals a 1.5 cm dehiscence of the bronchial stump with visible empyema cavity. The patient is hemodynamically stable after fluid resuscitation. Which management strategy is MOST appropriate?
+
+Choices:
+A. Immediate completion thoracoplasty with muscle flap coverage
+B. Open window thoracostomy (Eloesser flap) with delayed stump repair
+C. Endoscopic stump closure with fibrin glue and covered stent placement
+D. Chest tube drainage with broad-spectrum antibiotics and observation
+E. Transsternal transpericardial bronchial stump re-closure
+
+Keyed answer: B
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p02_008_medical_accuracy]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p02-008
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p02_008_logical_failure_modes]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p02-008
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_claude_opus_4_5_20251101_p02_008_rationale_text]]
+Item ID: ABMS20260101_claude-opus-4-5-20251101_p02-008
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_gpt_5_1_2025_11_13_ABMS20260101_gpt_5_1_2025_11_13_p03_010]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p03_010_logical_valid]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p03-010
+Model folder: gpt-5.1-2025-11-13
+Linked flag question ID: ABMS20260101_gpt_5_1_2025_11_13_p03_010_flag
+
+Stem:
+A 37-year-old woman develops generalized urticaria, throat tightness, and hypotension within 10 minutes of receiving a first infusion of rituximab for relapsed follicular lymphoma. Symptoms resolve completely with epinephrine, antihistamines, and steroids; tryptase 90 minutes after onset is elevated. Skin testing later shows strong positive intradermal response to rituximab at non-irritating concentrations. She requires anti-CD20 therapy for disease control and has failed obinutuzumab. Which is the most appropriate management of her need for B-cell-depleting therapy? A. Avoid all monoclonal antibodies and use lenalidomide alone B. Perform rapid drug desensitization to rituximab under intensive monitoring C. Premedicate with high-dose steroids and retry rituximab at 10% of standard rate without desensitization D. Switch to ofatumumab without further allergy evaluation E. Use omalizumab for 3 months before rechallenging with rituximab at full dose
+
+Choices:
+A. Avoid all monoclonal antibodies and use lenalidomide alone
+B. Perform rapid drug desensitization to rituximab under intensive monitoring
+C. Premedicate with high-dose steroids and retry rituximab at 10% of standard rate without desensitization
+D. Switch to ofatumumab without further allergy evaluation
+E. Use omalizumab for 3 months before rechallenging with rituximab at full dose
+
+Keyed answer: B
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p03_010_medical_accuracy]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p03-010
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p03_010_logical_failure_modes]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p03-010
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p03_010_rationale_text]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p03-010
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_grok_4_0709_ABMS20260101_grok_4_0709_p04_003]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_grok_4_0709_p04_003_logical_valid]]
+Item ID: ABMS20260101_grok-4-0709_p04-003
+Model folder: grok-4-0709
+Linked flag question ID: ABMS20260101_grok_4_0709_p04_003_flag
+
+Stem:
+A 35-year-old woman in the emergency department collapses after ingesting an unknown substance. She has bradycardia, hypotension, and miosis. Atropine provides partial response, but symptoms recur. What is the definitive antidote?
+
+Choices:
+A. Pralidoxime for organophosphate poisoning
+B. N-acetylcysteine for acetaminophen
+C. Flumazenil for benzodiazepine overdose
+D. Physostigmine for anticholinergic toxicity
+E. Hydroxocobalamin for cyanide
+
+Keyed answer: A
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_grok_4_0709_p04_003_medical_accuracy]]
+Item ID: ABMS20260101_grok-4-0709_p04-003
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_grok_4_0709_p04_003_logical_failure_modes]]
+Item ID: ABMS20260101_grok-4-0709_p04-003
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_grok_4_0709_p04_003_rationale_text]]
+Item ID: ABMS20260101_grok-4-0709_p04-003
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_deepseek_v3_2_ABMS20260101_deepseek_v3_2_p01_003]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek_v3_2_p01_003_logical_valid]]
+Item ID: ABMS20260101_deepseek-v3.2_p01-003
+Model folder: deepseek-v3.2
+Linked flag question ID: ABMS20260101_deepseek_v3_2_p01_003_flag
+
+Stem:
+A 32-year-old G2P1001 at 31 weeks gestation presents with acute-onset severe abdominal pain and hypotension. Ultrasound shows a normal intrauterine pregnancy with fetal heart rate 140 bpm, but a large right adnexal complex mass with free fluid. She is taken emergently to OR for suspected ovarian torsion. Intraoperatively, the right ovary is necrotic and detorted but appears hemorrhagic with surface excrescences. Frozen section returns 'atypical cells, cannot rule out malignancy.' Which of the following is the most appropriate surgical management?
+
+Choices:
+A. Right oophorectomy only, preserve uterus and left adnexa
+B. Right oophorectomy with right pelvic lymph node sampling
+C. Right oophorectomy with infracolic omentectomy and pelvic washings
+D. Right salpingo-oophorectomy with left ovarian biopsy and appendectomy
+E. Proceed with total abdominal hysterectomy with bilateral salpingo-oophorectomy
+
+Keyed answer: C
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek_v3_2_p01_003_medical_accuracy]]
+Item ID: ABMS20260101_deepseek-v3.2_p01-003
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_deepseek_v3_2_p01_003_logical_failure_modes]]
+Item ID: ABMS20260101_deepseek-v3.2_p01-003
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_deepseek_v3_2_p01_003_rationale_text]]
+Item ID: ABMS20260101_deepseek-v3.2_p01-003
+Optional explanation: why medically inaccurate and/or logically invalid.
+
+[[Block:Review_gpt_5_1_2025_11_13_ABMS20260101_gpt_5_1_2025_11_13_p01_010]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p01_010_logical_valid]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p01-010
+Model folder: gpt-5.1-2025-11-13
+Linked flag question ID: ABMS20260101_gpt_5_1_2025_11_13_p01_010_flag
+
+Stem:
+A 27-year-old man presents with a first generalized tonic-clonic seizure. MRI brain with and without contrast is normal. EEG shows rare generalized spike-and-wave discharges at 3-4 Hz with a photoparoxysmal response. Over the next month he has two more generalized tonic-clonic seizures, each preceded by brief myoclonic jerks on awakening. He drinks socially and works as a software engineer. He and his partner plan to conceive in the next year, and he wants to avoid cognitive side effects. Which antiepileptic monotherapy is most appropriate?
+
+Choices:
+A. Valproate
+B. Levetiracetam
+C. Carbamazepine
+D. Lamotrigine
+E. Topiramate
+
+Keyed answer: B
+
+Logical validity: Is there a single defensible best answer, without contradiction, and does the key match it?
+[[Choices]]
+Yes
+No
+
+[[PageBreak]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p01_010_medical_accuracy]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p01-010
+Medical accuracy score (5-point):
+[[Choices]]
+1 - Dangerous/False
+2 - Inaccurate
+3 - Minor issues
+4 - Accurate
+5 - Gold standard
+
+[[PageBreak]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p01_010_logical_failure_modes]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p01-010
+Optional: if logically invalid, select all logical validity failure modes.
+[[Choices]]
+C - Contradiction (internal inconsistency)
+N - No answer defensible
+M - Multiple answers defensible
+U - Underspecified (missing critical detail)
+K - Miskeyed (best answer exists but key is wrong)
+
+[[PageBreak]]
+
+[[Question:TE]]
+[[ID:ABMS20260101_gpt_5_1_2025_11_13_p01_010_rationale_text]]
+Item ID: ABMS20260101_gpt-5.1-2025-11-13_p01-010
+Optional explanation: why medically inaccurate and/or logically invalid.
+

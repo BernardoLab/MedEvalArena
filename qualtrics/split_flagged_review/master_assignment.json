@@ -1,0 +1,1352 @@
+[
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p01-005",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p02-002",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p03-004",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p04-001",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "A",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p05-008",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AB",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p01-008",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "A",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p01-009",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p02-001",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p02-005",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AB",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p05-009",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p01-008",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p02-003",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p04-009",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "A",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p05-006",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p05-009",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AB",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p01-002",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p01-003",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AB",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p02-002",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "A",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p03-004",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p04-007",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p01-004",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "A",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p01-007",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p02-008",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p04-001",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AB",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p04-008",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p02-004",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p04-001",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "A",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p04-010",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p05-009",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AB",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p05-010",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "A",
+    "assignment_type": "shared_pair",
+    "pair_id": "AD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p02-003",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "BE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p02-005",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "B",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p03-001",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "BD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p04-006",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "BC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p05-008",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "AB",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p02-005",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "AB",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p02-008",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "BE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p03-008",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "B",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p05-004",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "BD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p05-005",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "BC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p01-004",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "BD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p01-010",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "BC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p02-007",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "BE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p03-003",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "B",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p05-009",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "AB",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p01-003",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "AB",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p01-010",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "BD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p02-006",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "BE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p03-002",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "BC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p03-005",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "B",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p02-003",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "BD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p03-001",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "B",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p04-001",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "AB",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p04-004",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "BE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p04-010",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "BC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p01-007",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "BD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p02-008",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "BE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p04-002",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "B",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p04-003",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "BC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p05-009",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "B",
+    "assignment_type": "shared_pair",
+    "pair_id": "AB",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p02-002",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "AC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p02-004",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "CD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p02-010",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "CE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p03-008",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "C",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p04-006",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "BC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p01-004",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "CD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p02-001",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "AC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p02-006",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "CE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p04-002",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "C",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p05-005",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "BC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p01-010",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "BC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p02-003",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "AC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p02-004",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "C",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p03-009",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "CE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p04-007",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "CD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p01-005",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "C",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p03-002",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "BC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p03-004",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "AC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p03-006",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "CE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p03-010",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "CD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p01-007",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "AC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p03-009",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "C",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p04-003",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "CD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p04-010",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "BC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p05-008",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "CE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p01-008",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "CD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p02-010",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "C",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p04-003",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "BC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p04-006",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "CE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p04-010",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "C",
+    "assignment_type": "shared_pair",
+    "pair_id": "AC",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p01-005",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "AD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p02-004",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "CD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p02-008",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "DE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p03-001",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "BD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p03-009",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "D",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p01-003",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "D",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p01-004",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "CD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p05-004",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "BD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p05-006",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "DE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p05-009",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "AD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p01-004",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "BD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p03-001",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "D",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p04-007",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "CD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p05-001",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "DE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p05-006",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "AD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p01-002",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "AD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p01-010",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "BD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p02-004",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "D",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p03-003",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "DE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p03-010",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "CD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p01-005",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "D",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p02-003",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "BD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p04-003",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "CD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p04-008",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "AD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p04-009",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "DE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p01-007",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "BD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p01-008",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "CD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p02-001",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "DE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p05-004",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "D",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p05-010",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "D",
+    "assignment_type": "shared_pair",
+    "pair_id": "AD",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p02-003",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "BE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p02-008",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "DE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p02-010",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "CE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p03-004",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "AE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_claude-opus-4-5-20251101_p04-005",
+    "stratum_id": "claude-opus-4-5-20251101",
+    "rater_id": "E",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p01-009",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "AE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p02-006",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "CE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p02-008",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "BE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p05-002",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "E",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_deepseek-v3.2_p05-006",
+    "stratum_id": "deepseek-v3.2",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "DE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p01-008",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "AE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p02-007",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "BE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p03-009",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "CE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p05-001",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "DE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gemini-3-pro-preview_p05-008",
+    "stratum_id": "gemini-3-pro-preview",
+    "rater_id": "E",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p02-006",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "BE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p03-003",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "DE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p03-006",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "CE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p04-002",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "E",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_gpt-5.1-2025-11-13_p04-007",
+    "stratum_id": "gpt-5.1-2025-11-13",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "AE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p02-008",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "AE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p04-004",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "BE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p04-009",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "DE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p05-005",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "E",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_grok-4-0709_p05-008",
+    "stratum_id": "grok-4-0709",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "CE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p02-001",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "DE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p02-004",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "AE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p02-008",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "BE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p04-006",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "E",
+    "assignment_type": "shared_pair",
+    "pair_id": "CE",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  },
+  {
+    "question_id": "ABMS20260101_kimi-k2-thinking_p05-007",
+    "stratum_id": "kimi-k2-thinking",
+    "rater_id": "E",
+    "assignment_type": "unique",
+    "pair_id": "",
+    "seed": 20260220,
+    "run_id": "split_flagged_review_seed20260220"
+  }
+]

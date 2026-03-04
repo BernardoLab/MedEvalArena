@@ -1,0 +1,47 @@
+{
+  "run_id": "split_flagged_review_seed20260220",
+  "seed": 20260220,
+  "raters": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "num_strata": 6,
+  "questions_per_stratum_in_source": {
+    "claude-opus-4-5-20251101": 50,
+    "deepseek-v3.2": 50,
+    "gemini-3-pro-preview": 50,
+    "gpt-5.1-2025-11-13": 50,
+    "grok-4-0709": 50,
+    "kimi-k2-thinking": 50
+  },
+  "selected_unique_questions_total": 90,
+  "total_assignments": 150,
+  "questions_per_exam": {
+    "A": 30,
+    "B": 30,
+    "C": 30,
+    "D": 30,
+    "E": 30
+  },
+  "rater_survey_files": [
+    "qualtrics/split_flagged_review/survey_A.txt",
+    "qualtrics/split_flagged_review/survey_A_with_review_blocks.txt",
+    "qualtrics/split_flagged_review/flag_to_review_logic_map_A.csv",
+    "qualtrics/split_flagged_review/survey_B.txt",
+    "qualtrics/split_flagged_review/survey_B_with_review_blocks.txt",
+    "qualtrics/split_flagged_review/flag_to_review_logic_map_B.csv",
+    "qualtrics/split_flagged_review/survey_C.txt",
+    "qualtrics/split_flagged_review/survey_C_with_review_blocks.txt",
+    "qualtrics/split_flagged_review/flag_to_review_logic_map_C.csv",
+    "qualtrics/split_flagged_review/survey_D.txt",
+    "qualtrics/split_flagged_review/survey_D_with_review_blocks.txt",
+    "qualtrics/split_flagged_review/flag_to_review_logic_map_D.csv",
+    "qualtrics/split_flagged_review/survey_E.txt",
+    "qualtrics/split_flagged_review/survey_E_with_review_blocks.txt",
+    "qualtrics/split_flagged_review/flag_to_review_logic_map_E.csv"
+  ],
+  "qsf_outputs": {}
+}
