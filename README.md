@@ -119,22 +119,23 @@ uv run quizbench/generate_leaderboard_site.py --csv-by-model tmp/agg_majority_by
 
 ## Citation
 
-Prem, P., Shidara, K., Kuppa, V., Wheeler, E., Liu, F., Alaa, A., & Bernardo, D. (2026).
-*MedEvalArena: A Self-Generated, Peer-Judged Benchmark for Medical Reasoning*.
-medRxiv. https://doi.org/10.64898/2026.01.27.26344905
+Prem, P., Kuppa, V., Shidara, K., Wheeler, E., Chang, G., Liu, F., Alaa, A., & Bernardo, D. (2026).
+*Medical Reasoning in Large Language Models: Development and Evaluation of the MedEvalArena Benchmark*.
+Journal of Medical Internet Research, 28, e96885. https://doi.org/10.2196/96885
 
 ### BibTeX
 
 ```bibtex
 @article{prem2026medevaluarena,
-  title   = {MedEvalArena: A Self-Generated, Peer-Judged Benchmark for Medical Reasoning},
-  author  = {Prem, Preethi and Shidara, Kie and Kuppa, Vikasini and Wheeler, Esm{\'e} and Liu, Feng and Alaa, Ahmed and Bernardo, Danilo},
-  journal = {medRxiv},
+  title   = {Medical Reasoning in Large Language Models: Development and Evaluation of the {MedEvalArena} Benchmark},
+  author  = {Prem, Preethi and Kuppa, Vikasini and Shidara, Kie and Wheeler, Esm{\'e} and Chang, Gene and Liu, Feng and Alaa, Ahmed and Bernardo, Danilo},
+  journal = {Journal of Medical Internet Research},
   year    = {2026},
-  date    = {2026-01-27},
-  doi     = {10.64898/2026.01.27.26344905},
-  url     = {https://doi.org/10.64898/2026.01.27.26344905},
-  note    = {Preprint}
+  date    = {2026-11-20},
+  volume  = {28},
+  pages   = {e96885},
+  doi     = {10.2196/96885},
+  url     = {https://www.jmir.org/2026/1/e96885}
 }
 ```
 
