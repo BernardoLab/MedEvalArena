@@ -29,16 +29,20 @@ from typing import Any
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_COST_CSV_PATH = REPO_ROOT / "data" / "cost.csv"
 
+DEFAULT_PAPER_URL = "https://www.jmir.org/2026/1/e96885"
+
 DEFAULT_PUBLICATION_AUTHORS: list[dict[str, Any]] = [
     {"name": "Preethi Prem", "affiliations": [1]},
-    {"name": "Kie Shidara", "affiliations": [2]},
-    {"name": "Vikasini Kuppa", "affiliations": [3]},
-    {"name": "Feng Liu", "affiliations": [4]},
-    {"name": "Ahmed Alaa", "affiliations": [5]},
+    {"name": "Vikasini Kuppa", "affiliations": [2]},
+    {"name": "Kie Shidara", "affiliations": [3]},
+    {"name": "Esmé Wheeler", "affiliations": [3]},
+    {"name": "Gene Chang", "affiliations": [4]},
+    {"name": "Feng Liu", "affiliations": [5]},
+    {"name": "Ahmed Alaa", "affiliations": [4]},
     {
         "name": "Danilo Bernardo",
-       "url": "mailto:dbernardoj@gmail.com",
-        "affiliations": [2],
+        "url": "mailto:dbernardoj@gmail.com",
+        "affiliations": [3],
         "corresponding": True,
     },
 ]
@@ -47,30 +51,26 @@ DEFAULT_PUBLICATION_AFFILIATIONS: list[dict[str, Any]] = [
     {
         "id": 1,
         "text": (
-            "Carle Illinois College of Medicine, University of Illinois Urbana-Champaign, "
-            "Urbana, IL"
+            "Carle Illinois College of Medicine, University of Illinois "
+            "Urbana-Champaign, Champaign, IL"
         ),
     },
     {
         "id": 2,
         "text": (
+            "College of Natural and Agricultural Sciences, University of California, "
+            "Riverside, Riverside, CA"
+        ),
+    },
+    {
+        "id": 3,
+        "text": (
             "Weill Institute of Neurology and Neurosciences, University of California, "
             "San Francisco, San Francisco, CA"
         ),
     },
-    {"id": 3, "text": "University of California, Riverside, Riverside, CA"},
-    {
-        "id": 4,
-        "text": (
-            "Department of Systems Engineering, Stevens Institute of Technology, Hoboken, NJ"
-        ),
-    },
-    {
-        "id": 5,
-        "text": (
-            "Department of EECS, University of California Berkeley, Berkeley, CA"
-        ),
-    },
+    {"id": 4, "text": "Department of Neurosciences, University of California, Berkeley, Berkeley, CA"},
+    {"id": 5, "text": "Department of Industrial & Systems Engineering, Rutgers University, Piscataway, NJ"},
 ]
 
 
@@ -519,14 +519,17 @@ def render_index_html(*, payload: dict[str, Any]) -> str:
         "For questions, please open a GitHub issue on the repository."
     )
 
-    citation_title = "MedEvalArena: A Self-Generated, Peer-Judged Benchmark for Medical Reasoning"
-    citation_doi = "https://doi.org/10.64898/2026.01.27.26344905"
+    citation_title = (
+        "Medical Reasoning in Large Language Models: Development and "
+        "Evaluation of the MedEvalArena Benchmark"
+    )
+    citation_doi = "https://doi.org/10.2196/96885"
     citation_section = f"""
 <section class="section" id="Citation">
   <div class="container is-max-desktop content">
     <h2 class="title is-3">Citation</h2>
-    <p>Prem, P., Shidara, K., Kuppa, V., Wheeler, E., Liu, F., Alaa, A., &amp; Bernardo, D. (2026).
-    <em>{_h(citation_title)}</em>. medRxiv.
+    <p>Prem, P., Kuppa, V., Shidara, K., Wheeler, E., Chang, G., Liu, F., Alaa, A., &amp; Bernardo, D. (2026).
+    <em>{_h(citation_title)}</em>. Journal of Medical Internet Research, 28, e96885.
     <a href="{_h(citation_doi)}" target="_blank" rel="noopener">{_h(citation_doi)}</a></p>
   </div>
 </section>
@@ -573,10 +576,10 @@ def render_index_html(*, payload: dict[str, Any]) -> str:
             "name": citation_title,
             "url": paper_url or citation_doi,
             "identifier": citation_doi,
-            "datePublished": "2026-01-27",
+            "datePublished": "2026-11-20",
             "publisher": {
                 "@type": "Organization",
-                "name": "medRxiv",
+                "name": "Journal of Medical Internet Research",
             },
             "author": [
                 {"@type": "Person", "name": a.get("name")}
@@ -1079,8 +1082,8 @@ def render_index_html(*, payload: dict[str, Any]) -> str:
 
           <p>
             Read more analyses here: 
-          <a href="https://www.medrxiv.org/content/10.64898/2026.01.27.26344905v1">
-          https://www.medrxiv.org/content/10.64898/2026.01.27.26344905v1
+          <a href="{_h(DEFAULT_PAPER_URL)}">
+          {_h(DEFAULT_PAPER_URL)}
         </a>
           </p>
 
@@ -2296,7 +2299,7 @@ def parse_args() -> argparse.Namespace:
         "--paper-url",
         dest="paper_url",
         type=str,
-        default="https://www.medrxiv.org/content/10.64898/2026.01.27.26344905v1",
+        default=DEFAULT_PAPER_URL,
         help="Paper URL for the hero buttons (optional).",
     )
     parser.add_argument(
